@@ -1,0 +1,2 @@
+#AIDI2004Lab2-Fathia Jimoh
+GitHubActionsCIlabforAIDI2004.
